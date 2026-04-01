@@ -1,0 +1,86 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    text-align: center;
+}
+
+/* Heading */
+h2{
+    margin-top: 30px;
+    color: #333;
+}
+
+/* Form Container */
+.form-container{
+    background: white;
+    width: 320px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input{
+    width: 90%;
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Button */
+input[type="submit"]{
+    width: 95%;
+    padding: 10px;
+    background: linear-gradient(to right, #3b5bdb, #5c7cfa);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover{
+    opacity: 0.9;
+}
+
+/* Table Styling */
+table{
+    width: 85%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Header */
+th{
+    padding: 12px;
+    color: white;
+    background: linear-gradient(to right, #3b5bdb, #5c7cfa);
+}
+
+/* Rows */
+td{
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Alternate row color */
+tr:nth-child(even){
+    background-color: #f9f9f9;
+}
+
+/* Links */
+a{
+    color: #3b5bdb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover{
+    text-decoration: underline;
+}
